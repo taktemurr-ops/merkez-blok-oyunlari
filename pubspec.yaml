@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: 2ed882ffe33ab4bcba08c23fdb9014c1372e87d3
   # Merkezdeki oyunlar (her biri kendi deposunda)
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: f566fe4d01de4486da7828e9ce93afe5ec2b262b
+      ref: e404e86cf35eb7e5bc702acd554ce139673b4051
   oyun_blok_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-sudoku
@@ -58,7 +58,7 @@ dependencies:
   oyun_blok_kacisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-kacisi
-      ref: a8c0536ad0d35477dd1659c87c52fb628c756be1
+      ref: 2076fb52c6573b6117c32f36bc45173735f50d2e
   oyun_poliomino_yerlestirme:
     git:
       url: https://github.com/taktemurr-ops/oyun-poliomino-yerlestirme
@@ -86,7 +86,7 @@ dependencies:
   oyun_alan_bolme:
     git:
       url: https://github.com/taktemurr-ops/oyun-alan-bolme
-      ref: fdc032d6068d5603515fb8ff47102054602c27d1
+      ref: 6e57a463eb36e0deb910be2ad07ac13144682b4a
   oyun_renk_ikilileri:
     git:
       url: https://github.com/taktemurr-ops/oyun-renk-ikilileri
@@ -108,12 +108,12 @@ dependency_overrides:
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: f566fe4d01de4486da7828e9ce93afe5ec2b262b
+      ref: e404e86cf35eb7e5bc702acd554ce139673b4051
   # Tüm oyunlar aynı çekirdek sürümünü kullansın.
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: 2ed882ffe33ab4bcba08c23fdb9014c1372e87d3
 
 dev_dependencies:
   flutter_test:
