@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 2ed882ffe33ab4bcba08c23fdb9014c1372e87d3
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   game_001_block_puzzle_master:
     git:
@@ -22,7 +22,7 @@ dependencies:
   oyun_blok_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-sudoku
-      ref: 56d39d8bb429d14cb7b350d1137a6a1b50344f4a
+      ref: 855c8dc077d763f1749c7267c852d16b95939e2d
   oyun_blok_doldurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-doldurma
@@ -34,7 +34,7 @@ dependencies:
   oyun_blok_cesit_paketi:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-cesit-paketi
-      ref: 7a08168e68d3043746bd9d2d9fdbbff433486af4
+      ref: 24b638ca53299ae831ab8b88d1b824216e48e283
   oyun_altigen_blok:
     git:
       url: https://github.com/taktemurr-ops/oyun-altigen-blok
@@ -90,7 +90,7 @@ dependencies:
   oyun_renk_ikilileri:
     git:
       url: https://github.com/taktemurr-ops/oyun-renk-ikilileri
-      ref: ec5a257e10eaed9e7cd382008e88a35e255f5c5e
+      ref: 4721f3d7482e4efd2bf95a2cf57323c1cf8962a1
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -113,7 +113,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 2ed882ffe33ab4bcba08c23fdb9014c1372e87d3
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
 
 dev_dependencies:
   flutter_test:
