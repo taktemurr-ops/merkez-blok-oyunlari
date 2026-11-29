@@ -1,24 +1,24 @@
 Blokspellen bundelt 19 verschillende blokpuzzels en 20 bordvarianten in één app. Elk spel houdt eigen voortgang, missies en prestaties bij.
 
-• Blokpuzzelmeester: Plaats blokken, laat lijnen knallen!
-• Bloksudoku: Vul rijen, kolommen en vakken van 3x3!
-• Vul de Vorm: Vul de vorm met alle stukken!
-• Vallende Blokken: Plaats de stukken, ruim de rijen op!
-• Hexblokken: Maak lijnen in drie richtingen!
-• Blokschuiven: Schuif, laat vallen, maak de rij vol!
-• Getallenval: Voeg gelijke getallen samen, laat ze groeien!
-• Hexregen: Draai de zeshoek, combineer de kleuren!
+• Blokpuzzelmeester: Plaats blokken, laat lijnen knallen
+• Bloksudoku: Vul rijen, kolommen en vakken van 3x3
+• Vul de Vorm: Vul de vorm met alle stukken
+• Vallende Blokken: Plaats de stukken, ruim de rijen op
+• Hexblokken: Maak lijnen in drie richtingen
+• Blokschuiven: Schuif, laat vallen, maak de rij vol
+• Getallenval: Voeg gelijke getallen samen, laat ze groeien
+• Hexregen: Draai de zeshoek, combineer de kleuren
 • Retroconsole: 4 klassiekers op een puntscherm
-• Blokontsnapping: Vind de volgorde, haal ze allemaal weg!
-• Vijfpuzzel: Vul de rechthoek met stukken van vijf!
-• Kleurdeuren: Elk blok door de deur van zijn kleur!
-• Zandblokken: Strooi het zand, bouw een kleurenbrug!
-• Kubusmeester 3D: Draai de stukken, maak de kubus af!
-• Balanstoren: Trek, stapel en laat de tegenstander hem omgooien!
-• Kantelbak: Kantel, combineer, smelt!
-• Vlakverdeling: Verdeel volgens de getallen en vul het bord!
-• Kleurparen: Verbind 4 van één kleur, bouw ketens!
-• Blokkenavontuur: Ruim rijen op, onthul het verborgen plaatje!
+• Blokontsnapping: Vind de volgorde, haal ze allemaal weg
+• Vijfpuzzel: Vul de rechthoek met stukken van vijf
+• Kleurdeuren: Elk blok door de deur van zijn kleur
+• Zandblokken: Strooi het zand, bouw een kleurenbrug
+• Kubusmeester 3D: Draai de stukken, maak de kubus af
+• Balanstoren: Trek, stapel en laat de tegenstander hem omgooien
+• Kantelbak: Kantel, combineer, smelt
+• Vlakverdeling: Verdeel volgens de getallen en vul het bord
+• Kleurparen: Verbind 4 van één kleur, bouw ketens
+• Blokkenavontuur: Ruim rijen op, onthul het verborgen plaatje
 • Blokvariatie: borden en stukkensets
 
 Hoogtepunten

@@ -1,24 +1,24 @@
 Palikkapelit kokoaa 19 erilaista palikkapulmaa ja 20 pelilautamuunnelmaa yhteen sovellukseen. Jokaisella pelillä on oma edistyminen, tehtävät ja saavutukset.
 
-• Palikkapulmamestari: Aseta palikoita, räjäytä rivejä!
-• Palikkasudoku: Täytä rivit, sarakkeet ja 3x3-ruudut!
-• Täytä muoto: Täytä muoto kaikilla paloilla!
-• Putoavat palikat: Aseta palat, tyhjennä rivit!, Väriparit
-• Kuusikulmiopalikat: Täydennä rivejä kolmeen suuntaan!
-• Palikkaliuku: Liu'uta, pudota, täydennä rivi!
-• Numeropudotus: Yhdistä samat luvut ja kasvata niitä!
-• Kuusikulmiosade: Pyöritä kuusikulmiota, yhdistä värit!
+• Palikkapulmamestari: Aseta palikoita, räjäytä rivejä
+• Palikkasudoku: Täytä rivit, sarakkeet ja 3x3-ruudut
+• Täytä muoto: Täytä muoto kaikilla paloilla
+• Putoavat palikat: Aseta palat, tyhjennä rivit, Väriparit
+• Kuusikulmiopalikat: Täydennä rivejä kolmeen suuntaan
+• Palikkaliuku: Liu'uta, pudota, täydennä rivi
+• Numeropudotus: Yhdistä samat luvut ja kasvata niitä
+• Kuusikulmiosade: Pyöritä kuusikulmiota, yhdistä värit
 • Retrokonsoli: 4 klassikkoa pistenäytöllä
-• Palikkapako: Löydä järjestys ja vie kaikki ulos!
-• Viitospulma: Täytä suorakulmio viiden ruudun paloilla!
-• Väriovet: Jokainen palikka oman värinsä ovesta!
-• Hiekkapalikat: Kaada hiekkaa, rakenna värisilta!
-• Kuutiomestari 3D: Käännä palat, kokoa kuutio!
-• Tasapainotorni: Vedä, pinoa ja anna vastustajan kaataa se!
-• Kallistuslaatikko: Kallista, yhdistä, sulata!
-• Pinta-alajako: Jaa numeroiden mukaan ja täytä lauta!
-• Väriparit: Yhdistä 4 samanväristä, rakenna ketjuja!
-• Palikkaseikkailu: Tyhjennä rivejä, paljasta kuva!
+• Palikkapako: Löydä järjestys ja vie kaikki ulos
+• Viitospulma: Täytä suorakulmio viiden ruudun paloilla
+• Väriovet: Jokainen palikka oman värinsä ovesta
+• Hiekkapalikat: Kaada hiekkaa, rakenna värisilta
+• Kuutiomestari 3D: Käännä palat, kokoa kuutio
+• Tasapainotorni: Vedä, pinoa ja anna vastustajan kaataa se
+• Kallistuslaatikko: Kallista, yhdistä, sulata
+• Pinta-alajako: Jaa numeroiden mukaan ja täytä lauta
+• Väriparit: Yhdistä 4 samanväristä, rakenna ketjuja
+• Palikkaseikkailu: Tyhjennä rivejä, paljasta kuva
 • Palikkavalikoima: laudat ja palasarjat
 
 Kohokohdat

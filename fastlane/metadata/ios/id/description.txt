@@ -1,24 +1,24 @@
 Game Balok menghadirkan 19 teka-teki balok berbeda dan 20 varian papan dalam satu aplikasi. Setiap permainan punya progres, misi, dan pencapaian sendiri.
 
-• Master Puzzle Balok: Taruh balok, ledakkan garis!
-• Sudoku Balok: Isi baris, kolom, dan kotak 3x3!
-• Isi Bentuknya: Isi bentuk dengan semua keping!
-• Balok Jatuh: Taruh keping, bersihkan baris!
-• Balok Heksagon: Lengkapi garis di tiga arah!
-• Geser Balok: Geser, jatuhkan, lengkapi baris!
-• Jatuh Angka: Gabungkan angka sama, besarkan!
-• Hujan Heksagon: Putar heksagon, cocokkan warna!
+• Master Puzzle Balok: Taruh balok, ledakkan garis
+• Sudoku Balok: Isi baris, kolom, dan kotak 3x3
+• Isi Bentuknya: Isi bentuk dengan semua keping
+• Balok Jatuh: Taruh keping, bersihkan baris
+• Balok Heksagon: Lengkapi garis di tiga arah
+• Geser Balok: Geser, jatuhkan, lengkapi baris
+• Jatuh Angka: Gabungkan angka sama, besarkan
+• Hujan Heksagon: Putar heksagon, cocokkan warna
 • Konsol Retro: 4 game klasik di layar titik
-• Kabur Balok: Temukan urutannya, keluarkan semua!
-• Susun Lima: Isi persegi panjang dengan keping lima kotak!
-• Pintu Warna: Setiap balok lewat pintu warnanya!
-• Balok Pasir: Tuang pasir, bangun jembatan warna!
-• Master Kubus 3D: Putar keping, lengkapi kubus!
-• Menara Seimbang: Tarik, tumpuk, biar lawan yang merobohkan!
-• Kotak Miring: Miringkan, pasangkan, lelehkan!
-• Bagi Area: Bagi sesuai angka, penuhi papan!
-• Pasangan Warna: Satukan 4 warna sama, buat rantai!
-• Petualangan Balok: Bersihkan baris, buka gambar tersembunyi!
+• Kabur Balok: Temukan urutannya, keluarkan semua
+• Susun Lima: Isi persegi panjang dengan keping lima kotak
+• Pintu Warna: Setiap balok lewat pintu warnanya
+• Balok Pasir: Tuang pasir, bangun jembatan warna
+• Master Kubus 3D: Putar keping, lengkapi kubus
+• Menara Seimbang: Tarik, tumpuk, biar lawan yang merobohkan
+• Kotak Miring: Miringkan, pasangkan, lelehkan
+• Bagi Area: Bagi sesuai angka, penuhi papan
+• Pasangan Warna: Satukan 4 warna sama, buat rantai
+• Petualangan Balok: Bersihkan baris, buka gambar tersembunyi
 • Aneka Balok: papan dan set keping
 
 Sorotan

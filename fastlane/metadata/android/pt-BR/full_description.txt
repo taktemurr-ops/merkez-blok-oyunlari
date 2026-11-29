@@ -1,24 +1,24 @@
 Jogos de Blocos reúne 19 quebra-cabeças de blocos diferentes e 20 variantes de tabuleiro num só app. Cada jogo tem seu próprio progresso, missões e conquistas.
 
-• Mestre dos Blocos: Coloque blocos, exploda linhas!
-• Sudoku de Blocos: Preencha linhas, colunas e caixas 3x3!
-• Preencha a Forma: Preencha a forma com todas as peças!
-• Blocos que Caem: Coloque as peças, limpe as linhas!
-• Blocos Hexagonais: Complete linhas em três direções!
-• Deslize os Blocos: Deslize, solte, complete a linha!
-• Queda de Números: Junte números iguais e faça crescer!
-• Chuva Hexagonal: Gire o hexágono, combine as cores!
+• Mestre dos Blocos: Coloque blocos, exploda linhas
+• Sudoku de Blocos: Preencha linhas, colunas e caixas 3x3
+• Preencha a Forma: Preencha a forma com todas as peças
+• Blocos que Caem: Coloque as peças, limpe as linhas
+• Blocos Hexagonais: Complete linhas em três direções
+• Deslize os Blocos: Deslize, solte, complete a linha
+• Queda de Números: Junte números iguais e faça crescer
+• Chuva Hexagonal: Gire o hexágono, combine as cores
 • Console Retrô: 4 clássicos numa tela de pontos
-• Fuga de Blocos: Ache a ordem e tire todos!
-• Encaixe de Cinco: Preencha o retângulo com peças de cinco!
-• Portas Coloridas: Cada bloco pela porta da sua cor!
-• Blocos de Areia: Derrame a areia, construa uma ponte de cor!
-• Mestre do Cubo 3D: Gire as peças, complete o cubo!
-• Torre do Equilíbrio: Puxe, empilhe e deixe o rival derrubar!
-• Caixa Inclinada: Incline, junte, derreta!
-• Divisão de Áreas: Divida pelos números e preencha o tabuleiro!
-• Pares de Cores: Junte 4 da mesma cor, faça cadeias!
-• Aventura dos Blocos: Limpe linhas e revele a imagem!
+• Fuga de Blocos: Ache a ordem e tire todos
+• Encaixe de Cinco: Preencha o retângulo com peças de cinco
+• Portas Coloridas: Cada bloco pela porta da sua cor
+• Blocos de Areia: Derrame a areia, construa uma ponte de cor
+• Mestre do Cubo 3D: Gire as peças, complete o cubo
+• Torre do Equilíbrio: Puxe, empilhe e deixe o rival derrubar
+• Caixa Inclinada: Incline, junte, derreta
+• Divisão de Áreas: Divida pelos números e preencha o tabuleiro
+• Pares de Cores: Junte 4 da mesma cor, faça cadeias
+• Aventura dos Blocos: Limpe linhas e revele a imagem
 • Variedade de Blocos: tabuleiros e peças
 
 Destaques

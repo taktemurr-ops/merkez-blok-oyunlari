@@ -1,31 +1,31 @@
-Block Games brings 19 different block puzzles and 20 board variants together in one app. Every game keeps its own progress, missions and achievements.
+Block Games brings together 19 block puzzles and 20 board variants: classic place-and-clear, block sudoku, falling blocks, hex boards, sand and tilt puzzles, and a 3D cube. Every game keeps its own progress, missions and achievements.
 
-• Block Puzzle Master: Place blocks, blast lines!
-• Block Sudoku: Fill rows, columns and 3x3 boxes!
-• Block Fill: Fill the shape with every piece!
-• Falling Blocks: Place the pieces, clear the lines!
-• Hex Blocks: Complete lines in three directions!
-• Block Slide: Slide, drop, complete the row!
-• Number Drop: Merge equal numbers, grow them!
-• Hex Rain: Spin the hexagon, match the colors!
-• Retro Console: 4 classics on a dot screen
-• Block Escape: Find the order, clear them all!
-• Five-Block Fit: Fill the rectangle with five-cell pieces!
-• Color Doors: Every block through its own color door!
-• Sand Blocks: Pour the sand, build a color bridge!
-• Cube Master 3D: Turn the pieces, complete the cube!
-• Balance Tower: Pull, stack, and let your rival topple it!
-• Tilt Tray: Tilt, match, melt!
-• Area Split: Split by the numbers, fill the board!
-• Color Pairs: Join 4 of a colour, build chains!
-• Block Adventure: Clear lines, uncover the hidden picture!
-• Block Variety: boards and piece sets
+• Block Puzzle Master: place blocks and clear full lines
+• Block Sudoku: fill rows, columns and 3x3 boxes
+• Block Fill: fill the shape with no gaps left
+• Falling Blocks: drop the pieces in and clear lines
+• Hex Blocks: complete lines in three directions
+• Block Slide: slide, drop and complete the row
+• Number Drop: merge equal numbers to grow them
+• Hex Rain: turn the hexagon and bring colours together
+• Retro Console: 4 classic games on a dot-matrix screen
+• Block Escape: find the right order and clear them all
+• Five-Block Fit: fill the rectangle with five-cell pieces
+• Color Doors: each block leaves through its own colour door
+• Sand Blocks: pour the sand and build a colour bridge
+• Cube Master 3D: turn the pieces and complete the cube
+• Balance Tower: pull a block, stack it, let your rival topple it
+• Tilt Tray: tilt the tray to bring colours together and melt them
+• Area Split: divide the board by the numbers
+• Color Pairs: join four of a colour and build chains
+• Block Adventure: clear lines to uncover the picture below
+• Block Variety: a range of boards and piece sets
 
 Highlights
-• 100,000 levels per game, each checked by a solver.
-• Hints and undo whenever you need them.
-• Daily and weekly levels, missions, achievements and 33 languages.
+• 100,000 levels per game, each checked by a solver, so no board is unsolvable.
+• A hint when you are stuck, undo when a move goes wrong.
+• Daily and weekly levels, missions and achievements; 33 languages.
 • Plays offline on phones, tablets and the web.
-• No gambling, betting or 18+ content; suitable for all ages.
+• No gambling, betting or 18+ content; fine for all ages.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.

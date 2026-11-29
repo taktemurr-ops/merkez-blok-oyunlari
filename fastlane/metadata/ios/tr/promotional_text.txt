@@ -1,1 +1,1 @@
-19 blok bulmacası tek uygulamada: yerleştir, kaydır, erit, böl. İnternetsiz!
+Klasik blok bulmacadan blok sudokuya, altıgen tahtalardan kum bloklarına 19 oyun. Her bölüm çözülebilir; ipucu ve geri al hep açık.

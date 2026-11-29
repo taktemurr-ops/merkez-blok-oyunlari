@@ -1,24 +1,24 @@
 Blokspil samler 19 forskellige blokgåder og 20 brætvarianter i én app. Hvert spil har sine egne fremskridt, missioner og præstationer.
 
-• Blokpuslemester: Placer blokke, spræng linjer!
-• Bloksudoku: Udfyld rækker, kolonner og 3x3-felter!
-• Udfyld formen: Udfyld formen med alle brikkerne!
-• Faldende blokke: Placer brikkerne, ryd rækkerne!, Farvepar
-• Hexblokke: Fuldfør linjer i tre retninger!
-• Bloksliden: Skub, slip, fuldfør rækken!
-• Talfald: Slå ens tal sammen, og lad dem vokse!
-• Hexregn: Drej sekskanten, match farverne!
+• Blokpuslemester: Placer blokke, spræng linjer
+• Bloksudoku: Udfyld rækker, kolonner og 3x3-felter
+• Udfyld formen: Udfyld formen med alle brikkerne
+• Faldende blokke: Placer brikkerne, ryd rækkerne, Farvepar
+• Hexblokke: Fuldfør linjer i tre retninger
+• Bloksliden: Skub, slip, fuldfør rækken
+• Talfald: Slå ens tal sammen, og lad dem vokse
+• Hexregn: Drej sekskanten, match farverne
 • Retrokonsol: 4 klassikere på en prikskærm
-• Blokflugt: Find rækkefølgen, og få dem alle ud!
-• Fempuslespil: Udfyld rektanglet med femfeltsbrikker!
-• Farvedøre: Hver blok gennem døren i sin farve!
-• Sandblokke: Hæld sandet, byg en farvebro!
-• Terningmesteren 3D: Drej brikkerne, gør terningen færdig!
-• Balancetårnet: Træk, stabl, og lad modstanderen vælte det!
-• Vippekassen: Vip, saml, smelt!
-• Feltdeling: Del efter tallene, og fyld brættet!
-• Farvepar: Saml 4 i samme farve, byg kæder!
-• Blokeventyr: Ryd rækker, afslør billedet!
+• Blokflugt: Find rækkefølgen, og få dem alle ud
+• Fempuslespil: Udfyld rektanglet med femfeltsbrikker
+• Farvedøre: Hver blok gennem døren i sin farve
+• Sandblokke: Hæld sandet, byg en farvebro
+• Terningmesteren 3D: Drej brikkerne, gør terningen færdig
+• Balancetårnet: Træk, stabl, og lad modstanderen vælte det
+• Vippekassen: Vip, saml, smelt
+• Feltdeling: Del efter tallene, og fyld brættet
+• Farvepar: Saml 4 i samme farve, byg kæder
+• Blokeventyr: Ryd rækker, afslør billedet
 • Blokvariation: brætter og briksæt
 
 Højdepunkter

@@ -1,24 +1,24 @@
 Permainan Blok menghimpunkan 19 teka-teki blok berbeza dan 20 varian papan dalam satu aplikasi. Setiap permainan ada kemajuan, misi dan pencapaian sendiri.
 
-• Master Puzzle Blok: Letak blok, ledakkan garis!
-• Sudoku Blok: Isi baris, kolom, dan petak 3x3!
-• Isi Bentuknya: Isi bentuk dengan semua keping!
-• Blok Jatuh: Letak keping, bersihkan baris!
-• Blok Heksagon: Lengkapi garis di tiga arah!
-• Leret Blok: Leret, jatuhkan, lengkapi baris!
-• Nombor Jatuh: Gabungkan nombor sama, besarkan!
-• Hujan Heksagon: Putar heksagon, cocokkan warna!
+• Master Puzzle Blok: Letak blok, ledakkan garis
+• Sudoku Blok: Isi baris, kolom, dan petak 3x3
+• Isi Bentuknya: Isi bentuk dengan semua keping
+• Blok Jatuh: Letak keping, bersihkan baris
+• Blok Heksagon: Lengkapi garis di tiga arah
+• Leret Blok: Leret, jatuhkan, lengkapi baris
+• Nombor Jatuh: Gabungkan nombor sama, besarkan
+• Hujan Heksagon: Putar heksagon, cocokkan warna
 • Konsol Retro: 4 game klasik di layar titik
-• Blok Lolos: Cari susunannya, keluarkan semua!
-• Susun Lima: Isi persegi panjang dengan keping lima petak!
-• Pintu Warna: Setiap blok lewat pintu warnanya!
-• Blok Pasir: Tuang pasir, bangun jembatan warna!
-• Master Kubus 3D: Putar keping, lengkapi kubus!
-• Menara Seimbang: Tarik, susun, biar lawan yang merobohkan!
-• Kotak Senget: Sengetkan, padankan, cairkan!
-• Bahagi Kawasan: Bahagi mengikut nombor, penuhkan papan!
-• Pasangan Warna: Satukan 4 warna sama, bina rantai!
-• Pengembaraan Blok: Kosongkan baris, dedahkan gambar tersembunyi!
+• Blok Lolos: Cari susunannya, keluarkan semua
+• Susun Lima: Isi persegi panjang dengan keping lima petak
+• Pintu Warna: Setiap blok lewat pintu warnanya
+• Blok Pasir: Tuang pasir, bangun jembatan warna
+• Master Kubus 3D: Putar keping, lengkapi kubus
+• Menara Seimbang: Tarik, susun, biar lawan yang merobohkan
+• Kotak Senget: Sengetkan, padankan, cairkan
+• Bahagi Kawasan: Bahagi mengikut nombor, penuhkan papan
+• Pasangan Warna: Satukan 4 warna sama, bina rantai
+• Pengembaraan Blok: Kosongkan baris, dedahkan gambar tersembunyi
 • Aneka Blok: papan dan set keping
 
 Sorotan
