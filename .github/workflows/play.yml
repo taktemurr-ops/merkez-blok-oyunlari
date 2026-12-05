@@ -292,5 +292,5 @@ jobs:
             echo "::warning::'store' sürümünde store-graphics.zip yok: yalnızca metinler yükleniyor (store-shots iş akışını çalıştırın)."
           fi
           fastlane supply --package_name "$PACKAGE" --track "$TRACK" --version_code "$VERSION_CODE" --metadata_path fastlane/metadata/android \
-            --skip_upload_apk true --skip_upload_aab true --skip_upload_changelogs true $IMG \
+            --skip_upload_apk true --skip_upload_aab true --skip_upload_changelogs true $IMG --changes_not_sent_for_review true \
             || { echo "::warning::Mağaza metinleri/görselleri yüklenemedi (ikili paket yüklendi). Günlüğe bakın."; exit 1; }
