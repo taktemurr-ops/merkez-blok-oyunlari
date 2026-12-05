@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
+      ref: fa993201d44eddcbdd4ebec09fc14685cf26803f
   # Merkezdeki oyunlar (her biri kendi deposunda)
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 8f270c5d21cd6f73405a3ab480817851041b4eb2
+      ref: 7757019bfbe22362e8f7140f9ce1efd94c31b8e3
   oyun_blok_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-sudoku
@@ -108,12 +108,12 @@ dependency_overrides:
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 8f270c5d21cd6f73405a3ab480817851041b4eb2
+      ref: 7757019bfbe22362e8f7140f9ce1efd94c31b8e3
   # Tüm oyunlar aynı çekirdek sürümünü kullansın.
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
+      ref: fa993201d44eddcbdd4ebec09fc14685cf26803f
 
 dev_dependencies:
   flutter_test:
