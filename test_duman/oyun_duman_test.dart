@@ -172,7 +172,7 @@ class _Run {
       return;
     }
     texts(step);
-    final resume = find.descendant(of: pauseDialog, matching: find.text('Devam et'));
+    final resume = find.descendant(of: pauseDialog, matching: find.byIcon(Icons.play_arrow_rounded));
     if (resume.evaluate().isEmpty) {
       issue(step, '"Devam et" düğmesi yok');
       closePopups();
@@ -229,6 +229,10 @@ void main() {
       tester.view.physicalSize = const Size(1080, 2340);
       tester.view.devicePixelRatio = 3;
       addTearDown(tester.view.reset);
+      // Cihaz dili Türkçe: oyunlar da Türkçe açılır.
+      tester.platformDispatcher.localeTestValue = const Locale('tr', 'TR');
+      tester.platformDispatcher.localesTestValue = const [Locale('tr', 'TR')];
+      addTearDown(tester.platformDispatcher.clearAllTestValues);
       _log('DUMAN_BASLA|${g.gameId}');
       final run = _Run(tester, g.gameId);
       final s = (await tester.runAsync(_services))!;
@@ -315,7 +319,7 @@ void main() {
                       await tester.binding.handlePopRoute();
                       await run.settle(ms: 60);
                       if (await run.until(run.pauseDialog, maxMs: 3000)) {
-                        final quit = find.descendant(of: run.pauseDialog, matching: find.text('Çık'));
+                        final quit = find.descendant(of: run.pauseDialog, matching: find.byIcon(Icons.exit_to_app_rounded));
                         if (quit.evaluate().isEmpty) {
                           run.issue('çık', '"Çık" düğmesi yok');
                         } else {
@@ -359,7 +363,7 @@ void main() {
           // Oyun ekranında geri tuşu çıkmaz, duraklatır.
           await tester.binding.handlePopRoute();
           await run.settle(ms: 60);
-          final quit = find.descendant(of: run.pauseDialog, matching: find.text('Çık'));
+          final quit = find.descendant(of: run.pauseDialog, matching: find.byIcon(Icons.exit_to_app_rounded));
           if (quit.evaluate().isNotEmpty) await tester.tap(quit.first, warnIfMissed: false);
         } else {
           await tester.binding.handlePopRoute();
