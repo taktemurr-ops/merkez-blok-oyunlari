@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 4a1b380cf0c923fb007612eb7b0e3ac87531e485
+      ref: 49994b30254299f1850a9c093dda168a9580485a
   # Merkezdeki oyunlar (her biri kendi deposunda)
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 7757019bfbe22362e8f7140f9ce1efd94c31b8e3
+      ref: a1254a98e3a35c6b054903b4050f968cccb4ddaa
   oyun_blok_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-sudoku
@@ -108,12 +108,12 @@ dependency_overrides:
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 7757019bfbe22362e8f7140f9ce1efd94c31b8e3
+      ref: a1254a98e3a35c6b054903b4050f968cccb4ddaa
   # Tüm oyunlar aynı çekirdek sürümünü kullansın.
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 4a1b380cf0c923fb007612eb7b0e3ac87531e485
+      ref: 49994b30254299f1850a9c093dda168a9580485a
 
 dev_dependencies:
   flutter_test:
@@ -133,6 +133,32 @@ flutter:
     - assets/sfx/
     - assets/config/
     - assets/branding/
+    - assets/rd/
+  # Yeni tasarım yazı tipi (Fira Sans, SIL Open Font License 1.1; assets/fonts/FiraSans-OFL.txt).
+  fonts:
+    - family: RdFira
+      fonts:
+        - asset: assets/fonts/FiraSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/FiraSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/FiraSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/FiraSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/FiraSans-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/FiraSans-Black.ttf
+          weight: 900
+        - asset: assets/fonts/FiraSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/FiraSans-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/FiraSans-BlackItalic.ttf
+          weight: 900
+          style: italic
 
 flutter_launcher_icons:
   android: true
