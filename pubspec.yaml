@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 31230a8abe79cdc6f24c7ea22bf75b581312c191
+      ref: d935fd73f154f3735e0eb52610e2f0af46a778a5
   # Merkezdeki oyunlar (her biri kendi deposunda)
   game_001_block_puzzle_master:
     git:
@@ -113,7 +113,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 31230a8abe79cdc6f24c7ea22bf75b581312c191
+      ref: d935fd73f154f3735e0eb52610e2f0af46a778a5
 
 dev_dependencies:
   flutter_test:
