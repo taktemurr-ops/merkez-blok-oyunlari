@@ -18,79 +18,79 @@ dependencies:
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: a1254a98e3a35c6b054903b4050f968cccb4ddaa
   oyun_blok_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-sudoku
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 855c8dc077d763f1749c7267c852d16b95939e2d
   oyun_blok_doldurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-doldurma
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: cdfa2e5f4fa92853b8b4a3002864145df2b051f1
   oyun_dusen_bloklar:
     git:
       url: https://github.com/taktemurr-ops/oyun-dusen-bloklar
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 5ade3d414902ce0ce0a9723c70efbe4106ec6097
   oyun_blok_cesit_paketi:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-cesit-paketi
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 24b638ca53299ae831ab8b88d1b824216e48e283
   oyun_altigen_blok:
     git:
       url: https://github.com/taktemurr-ops/oyun-altigen-blok
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 9cb4e30fb8aafbdd394c848da2c4774a3cb3fc0d
   oyun_blok_kaydirma:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-kaydirma
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 8a9d5e2b1ea26d29bce2958cb25cdecfb71e7692
   oyun_sayili_blok_dusurme:
     git:
       url: https://github.com/taktemurr-ops/oyun-sayili-blok-dusurme
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: b677ea2f0085f22952d02307f732bba73faf906a
   oyun_altigen_dusen_bloklar:
     git:
       url: https://github.com/taktemurr-ops/oyun-altigen-dusen-bloklar
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 8762e8bd9d5881b4ed08c568f48ad18570f9db23
   oyun_retro_tugla_konsolu:
     git:
       url: https://github.com/taktemurr-ops/oyun-retro-tugla-konsolu
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 742b98f2f67c8a3d56b823438653f9db4567c189
   oyun_blok_kacisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-kacisi
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 2076fb52c6573b6117c32f36bc45173735f50d2e
   oyun_poliomino_yerlestirme:
     git:
       url: https://github.com/taktemurr-ops/oyun-poliomino-yerlestirme
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: d36831d85a93842a93309d5b6df9bd706173430c
   oyun_renkli_blok_cikisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-renkli-blok-cikisi
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 03d88b50ab811c531546506c0f5a91ad5176b043
   oyun_kum_bloklari:
     git:
       url: https://github.com/taktemurr-ops/oyun-kum-bloklari
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 02bf29b3fb89b66fdab429f7ed0972a3dfdfdf12
   oyun_3b_kup_bulmaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-3b-kup-bulmaca
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: e4e3a4bfde8a7f89aaf457bc90217a59d29711d2
   oyun_blok_kule_dengesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-kule-dengesi
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 2d1162ca598cf04f3304b3e3d25000ec7d5b98c6
   oyun_egim_kutusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-egim-kutusu
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 15ba6fb03eb3d2628e68f5bc922e72fb4d93f08c
   oyun_alan_bolme:
     git:
       url: https://github.com/taktemurr-ops/oyun-alan-bolme
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 6e57a463eb36e0deb910be2ad07ac13144682b4a
   oyun_renk_ikilileri:
     git:
       url: https://github.com/taktemurr-ops/oyun-renk-ikilileri
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: 4721f3d7482e4efd2bf95a2cf57323c1cf8962a1
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -103,12 +103,12 @@ dependency_overrides:
   oyun_blok_doldurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-blok-doldurma
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: cdfa2e5f4fa92853b8b4a3002864145df2b051f1
   # Blok motoru: bütün blok oyunları aynı sürümü kullansın.
   game_001_block_puzzle_master:
     git:
       url: https://github.com/taktemurr-ops/game-001-block-puzzle-master
-      ref: 89b51078d8aed6c5b268920aad958a7d66c660bb
+      ref: a1254a98e3a35c6b054903b4050f968cccb4ddaa
   # Tüm oyunlar aynı çekirdek sürümünü kullansın.
   studio_core:
     git:
