@@ -89,6 +89,16 @@ class _Run {
     return f.evaluate().isNotEmpty;
   }
 
+  /// [f] kaybolana dek bekler (geçiş animasyonları).
+  Future<bool> gone(Finder f, {int maxMs = 4000}) async {
+    final sw = Stopwatch()..start();
+    while (sw.elapsedMilliseconds < maxMs) {
+      if (f.evaluate().isEmpty) return true;
+      await settle(ms: 60, pumps: 2);
+    }
+    return f.evaluate().isEmpty;
+  }
+
   /// Sayfayı kaydırarak [f]'yi görünür yapar.
   Future<bool> reveal(Finder f) async {
     for (var i = 0; i < 10 && f.evaluate().isEmpty; i++) {
@@ -181,7 +191,7 @@ class _Run {
     }
     await settle(ms: 60);
     check('$step (devam)');
-    if (pauseDialog.evaluate().isNotEmpty) issue(step, 'devam sonrası pencere kapanmadı');
+    if (!await gone(pauseDialog)) issue(step, 'devam sonrası pencere kapanmadı');
     if (play.evaluate().isEmpty) issue(step, 'devam sonrası oyun ekranı yok');
   }
 
@@ -326,7 +336,7 @@ void main() {
                           await tester.tap(quit.first, warnIfMissed: false);
                           await run.settle(ms: 200);
                           run.check('çık');
-                          if (run.play.evaluate().isNotEmpty) run.issue('çık', 'oyundan çıkılamadı');
+                          if (!await run.gone(run.play)) run.issue('çık', 'oyundan çıkılamadı');
                           if (find.byKey(const ValueKey('rd-select-go')).evaluate().isEmpty) {
                             run.issue('çık', 'oyundan çıkınca seçim sayfasına dönülmedi');
                           }
