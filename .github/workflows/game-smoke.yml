@@ -2,19 +2,14 @@ name: Oyun duman testi (her oyun kabuktan açılıp oynanır)
 
 # Merkezdeki her oyun yeni kabuktan gerçek akışla açılır: detay → seçim →
 # oyun → duraklat/devam → geri tuşu → dokunuşlar → bitir → sonuç → tekrar/menü.
-# Elle başlatılır; "pins" ile çekirdek/motor commit'leri yalnız bu koşuda
-# denenir (pubspec commit'lenmez).
+# test_duman/ değişince (redesign dalı) çalışır. test_duman/pins.txt ile
+# çekirdek/motor commit'leri yalnız bu koşuda denenir (pubspec değişmez):
+#   PINS=studio_core=<sha>,masa_motoru=<sha>
+#   ONLY=oyun-a,oyun-b   (boş: bütün oyunlar)
 on:
-  workflow_dispatch:
-    inputs:
-      pins:
-        description: "Geçici sürümler: paket=sha,paket2=sha (ör. studio_core=abc,masa_motoru=def)"
-        required: false
-        default: ""
-      only:
-        description: "Yalnız bu oyunlar (virgülle oyun kimlikleri; boş: hepsi)"
-        required: false
-        default: ""
+  push:
+    branches: [redesign]
+    paths: ['test_duman/**']
 
 permissions:
   contents: read
@@ -46,14 +41,13 @@ jobs:
       - name: Fonts
         run: sudo apt-get install -yq fonts-noto-core fonts-noto-color-emoji > /dev/null || (sudo apt-get update -q && sudo apt-get install -yq fonts-noto-core fonts-noto-color-emoji > /dev/null)
       - name: Temporary pins
-        env:
-          PINS: ${{ inputs.pins }}
-        run: python3 tool/duman_pins.py "$PINS"
+        run: |
+          PINS=$(grep -h '^PINS=' test_duman/pins.txt 2>/dev/null | cut -d= -f2- || true)
+          python3 tool/duman_pins.py "$PINS"
       - run: flutter pub get
       - name: Play every game
-        env:
-          ONLY: ${{ inputs.only }}
         run: |
+          ONLY=$(grep -h '^ONLY=' test_duman/pins.txt 2>/dev/null | cut -d= -f2- || true)
           set -o pipefail
           flutter test test_duman/oyun_duman_test.dart --reporter expanded --dart-define=ONLY="$ONLY" 2>&1 | tee duman.log
       - name: Summary
